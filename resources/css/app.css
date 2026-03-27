@@ -1,0 +1,357 @@
+@import "@fortawesome/fontawesome-free/css/all.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --background: 220 20% 97%;
+        --foreground: 222 47% 11%;
+
+        --card: 0 0% 100%;
+        --card-foreground: 222 47% 11%;
+
+        --popover: 0 0% 100%;
+        --popover-foreground: 222 47% 11%;
+
+        --primary: 230 60% 28%;
+        --primary-foreground: 0 0% 100%;
+
+        --secondary: 220 20% 96%;
+        --secondary-foreground: 222 47% 11%;
+
+        --muted: 220 14% 96%;
+        --muted-foreground: 220 9% 46%;
+
+        --accent: 220 20% 96%;
+        --accent-foreground: 222 47% 11%;
+
+        --destructive: 0 84% 60%;
+        --destructive-foreground: 0 0% 100%;
+
+        --border: 220 13% 91%;
+        --input: 220 13% 91%;
+        --ring: 230 60% 28%;
+
+        --radius: 0.5rem;
+
+        /* Neutral scale */
+        --neutral-50: 220 20% 98%;
+        --neutral-100: 220 20% 96%;
+        --neutral-200: 220 13% 91%;
+        --neutral-300: 220 12% 84%;
+        --neutral-400: 220 10% 64%;
+        --neutral-500: 220 9% 46%;
+        --neutral-600: 222 18% 36%;
+        --neutral-700: 222 26% 26%;
+        --neutral-800: 222 35% 18%;
+        --neutral-900: 222 47% 11%;
+        --neutral-950: 222 56% 8%;
+
+        /* Primary scale */
+        --primary-50: 230 70% 97%;
+        --primary-100: 230 70% 93%;
+        --primary-200: 230 66% 85%;
+        --primary-300: 230 63% 74%;
+        --primary-400: 230 60% 62%;
+        --primary-500: 230 60% 50%;
+        --primary-600: 230 60% 40%;
+        --primary-700: 230 60% 34%;
+        --primary-800: 230 60% 28%;
+        --primary-900: 230 58% 23%;
+        --primary-950: 230 55% 15%;
+
+        /* Success scale (stat-divalidasi) */
+        --success-50: 150 60% 96%;
+        --success-100: 150 58% 90%;
+        --success-200: 150 55% 82%;
+        --success-300: 150 52% 70%;
+        --success-400: 150 53% 57%;
+        --success-500: 150 56% 48%;
+        --success-600: 150 60% 40%;
+        --success-700: 150 61% 33%;
+        --success-800: 150 58% 27%;
+        --success-900: 150 50% 23%;
+        --success-950: 150 45% 14%;
+
+        /* Destructive scale */
+        --danger-50: 0 86% 97%;
+        --danger-100: 0 93% 94%;
+        --danger-200: 0 96% 89%;
+        --danger-300: 0 94% 82%;
+        --danger-400: 0 90% 72%;
+        --danger-500: 0 84% 60%;
+        --danger-600: 0 75% 51%;
+        --danger-700: 0 68% 42%;
+        --danger-800: 0 61% 34%;
+        --danger-900: 0 56% 29%;
+        --danger-950: 0 50% 18%;
+
+        /* Proposal / warning yellow scale */
+        --warning-50: 45 90% 96%;
+        --warning-100: 45 86% 90%;
+        --warning-200: 45 82% 82%;
+        --warning-300: 45 80% 72%;
+        --warning-400: 45 76% 60%;
+        --warning-500: 45 70% 50%;
+        --warning-600: 45 68% 42%;
+        --warning-700: 45 64% 34%;
+        --warning-800: 45 60% 28%;
+        --warning-900: 45 56% 24%;
+        --warning-950: 45 52% 15%;
+
+        /* Validasi orange scale */
+        --orange-50: 15 86% 96%;
+        --orange-100: 15 82% 92%;
+        --orange-200: 15 78% 84%;
+        --orange-300: 15 76% 72%;
+        --orange-400: 15 76% 60%;
+        --orange-500: 15 80% 55%;
+        --orange-600: 15 74% 47%;
+        --orange-700: 15 68% 40%;
+        --orange-800: 15 62% 33%;
+        --orange-900: 15 58% 27%;
+        --orange-950: 15 52% 17%;
+
+        /* Review purple scale */
+        --review-50: 270 70% 97%;
+        --review-100: 270 65% 93%;
+        --review-200: 270 62% 85%;
+        --review-300: 270 60% 76%;
+        --review-400: 270 58% 65%;
+        --review-500: 270 60% 55%;
+        --review-600: 270 58% 47%;
+        --review-700: 270 55% 40%;
+        --review-800: 270 52% 33%;
+        --review-900: 270 48% 27%;
+        --review-950: 270 45% 17%;
+
+        --sidebar-bg: 230 55% 22%;
+        --sidebar-fg: 220 20% 85%;
+        --sidebar-heading: 220 20% 60%;
+        --sidebar-active: 230 60% 30%;
+        --sidebar-hover: 230 50% 26%;
+
+        --stat-proposal: 45 80% 90%;
+        --stat-proposal-icon: 45 70% 50%;
+        --stat-validasi: 15 80% 92%;
+        --stat-validasi-icon: 15 80% 55%;
+        --stat-divalidasi: 150 60% 90%;
+        --stat-divalidasi-icon: 150 60% 45%;
+        --stat-review: 270 60% 92%;
+        --stat-review-icon: 270 60% 55%;
+
+        --qm-master: 45 70% 90%;
+        --qm-master-icon: 45 60% 50%;
+        --qm-validasi: 150 50% 90%;
+        --qm-validasi-icon: 150 50% 45%;
+        --qm-reviewer: 270 50% 92%;
+        --qm-reviewer-icon: 270 50% 55%;
+
+        --sidebar-background: 0 0% 98%;
+        --sidebar-foreground: 240 5.3% 26.1%;
+        --sidebar-primary: 240 5.9% 10%;
+        --sidebar-primary-foreground: 0 0% 98%;
+        --sidebar-accent: 240 4.8% 95.9%;
+        --sidebar-accent-foreground: 240 5.9% 10%;
+        --sidebar-border: 220 13% 91%;
+        --sidebar-ring: 217.2 91.2% 59.8%;
+    }
+
+    .dark {
+        --background: 222 84% 4.9%;
+        --foreground: 210 40% 98%;
+        --card: 222 84% 4.9%;
+        --card-foreground: 210 40% 98%;
+        --popover: 222 84% 4.9%;
+        --popover-foreground: 210 40% 98%;
+        --primary: 210 40% 98%;
+        --primary-foreground: 222 47% 11%;
+        --secondary: 217 33% 17%;
+        --secondary-foreground: 210 40% 98%;
+        --muted: 217 33% 17%;
+        --muted-foreground: 215 20% 65%;
+        --accent: 217 33% 17%;
+        --accent-foreground: 210 40% 98%;
+        --destructive: 0 63% 31%;
+        --destructive-foreground: 210 40% 98%;
+        --border: 217 33% 17%;
+        --input: 217 33% 17%;
+        --ring: 213 27% 84%;
+        --sidebar-background: 240 5.9% 10%;
+        --sidebar-foreground: 240 4.8% 95.9%;
+        --sidebar-primary: 224.3 76.3% 48%;
+        --sidebar-primary-foreground: 0 0% 100%;
+        --sidebar-accent: 240 3.7% 15.9%;
+        --sidebar-accent-foreground: 240 4.8% 95.9%;
+        --sidebar-border: 240 3.7% 15.9%;
+        --sidebar-ring: 217.2 91.2% 59.8%;
+    }
+
+    * {
+        @apply border-border;
+    }
+
+    body {
+        @apply bg-background text-foreground font-sans;
+    }
+
+    [x-cloak] {
+        display: none !important;
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+        width: 4px;
+        height: 4px;
+    }
+
+    .no-scrollbar::-webkit-scrollbar-track {
+        background: transparent;
+    }
+
+    .no-scrollbar::-webkit-scrollbar-thumb {
+        background: hsl(var(--neutral-200));
+        border-radius: 4px;
+    }
+
+    .no-scrollbar:hover::-webkit-scrollbar-thumb {
+        background: hsl(var(--neutral-300));
+    }
+
+    a[href],
+    button,
+    [role="button"] {
+        cursor: pointer;
+    }
+
+    button:disabled,
+    [disabled],
+    a[aria-disabled="true"] {
+        cursor: not-allowed;
+    }
+}
+
+@layer components {
+    .hibah-funding-table tbody td:nth-child(8) {
+        @apply border-l border-gray-200;
+    }
+
+    .proposal-timeline-circle--rejected {
+        @apply border-red-400 bg-red-500 text-white shadow-red-200;
+    }
+
+    .proposal-timeline-circle--current {
+        @apply border-emerald-400 bg-emerald-500 text-white shadow-emerald-200 ring-4 ring-emerald-100;
+    }
+
+    .proposal-timeline-circle--done {
+        @apply border-emerald-400 bg-emerald-500 text-white shadow-emerald-200;
+    }
+
+    .proposal-timeline-circle--idle {
+        @apply border-gray-200 bg-white text-gray-400;
+    }
+
+    .proposal-timeline-mobile-circle--rejected {
+        @apply border-red-400 bg-red-500 text-white;
+    }
+
+    .proposal-timeline-mobile-circle--current {
+        @apply border-emerald-400 bg-emerald-500 text-white ring-4 ring-emerald-100;
+    }
+
+    .proposal-timeline-mobile-circle--done {
+        @apply border-emerald-400 bg-emerald-500 text-white;
+    }
+
+    .proposal-timeline-mobile-circle--idle {
+        @apply border-gray-200 bg-white text-gray-400;
+    }
+
+    .proposal-timeline-badge--rejected {
+        @apply bg-red-50 text-red-600;
+    }
+
+    .proposal-timeline-badge--current {
+        @apply bg-emerald-50 text-emerald-700;
+    }
+
+    .proposal-timeline-badge--idle {
+        @apply bg-gray-100 text-gray-500;
+    }
+
+    .proposal-timeline-date--rejected {
+        @apply text-red-600;
+    }
+
+    .proposal-timeline-date--current {
+        @apply text-emerald-600;
+    }
+
+    .proposal-timeline-date--idle {
+        @apply text-gray-400;
+    }
+
+    .rich-editor-shell {
+        @apply mt-1.5 overflow-hidden rounded-xl border border-gray-300 bg-white shadow-sm transition duration-150 ease-in-out;
+    }
+
+    .rich-editor-shell:focus-within {
+        @apply border-primary-500 ring-2 ring-primary-500/20;
+    }
+
+    .rich-editor-shell .ql-toolbar.ql-snow {
+        @apply border-0 border-b border-gray-200 bg-gray-50/80;
+    }
+
+    .rich-editor-shell .ql-container.ql-snow {
+        @apply min-h-[180px] border-0 text-sm leading-relaxed text-gray-800;
+    }
+
+    .rich-editor-shell .ql-editor {
+        @apply min-h-[180px];
+    }
+
+    .proposal-richtext {
+        @apply text-sm leading-relaxed text-gray-800;
+    }
+
+    .proposal-richtext p {
+        @apply mb-2;
+    }
+
+    .proposal-richtext p:last-child {
+        @apply mb-0;
+    }
+
+    .proposal-richtext ul,
+    .proposal-richtext ol {
+        @apply ml-5 mb-2;
+    }
+
+    .proposal-richtext img {
+        @apply my-2 max-w-full rounded-lg border border-gray-200;
+    }
+
+    .proposal-richtext table {
+        @apply my-2 w-full border-collapse;
+    }
+
+    .proposal-richtext table td,
+    .proposal-richtext table th {
+        @apply border border-gray-200 px-2 py-1;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
